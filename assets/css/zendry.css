@@ -1,0 +1,59 @@
+.zendry-pix {
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 24px;
+	margin: 0 0 32px;
+	max-width: 520px;
+}
+.zendry-pix__title {
+	margin-top: 0;
+}
+.zendry-pix__test {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	padding: 8px 12px;
+	font-size: 0.9em;
+}
+.zendry-pix__steps {
+	margin: 0 0 16px 1.2em;
+}
+.zendry-pix__qr {
+	display: flex;
+	justify-content: center;
+	margin: 16px 0;
+}
+.zendry-pix__qr canvas {
+	max-width: 100%;
+	height: auto !important;
+}
+.zendry-pix__label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+.zendry-pix__code {
+	width: 100%;
+	font-family: monospace;
+	font-size: 0.85em;
+	word-break: break-all;
+	resize: none;
+}
+.zendry-pix__copy {
+	margin-top: 8px;
+}
+.zendry-pix__status {
+	margin: 16px 0 0;
+	font-weight: 600;
+}
+.zendry-pix--paid {
+	border-color: #00a32a;
+}
+.zendry-pix--paid .zendry-pix__status {
+	color: #00a32a;
+}
+.zendry-pix--expired {
+	border-color: #d63638;
+}
+.zendry-pix--expired .zendry-pix__status {
+	color: #d63638;
+}
